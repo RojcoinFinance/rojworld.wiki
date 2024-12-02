@@ -1,0 +1,1 @@
+Rojcoin, builded for Mesopotamia future ecosystem and economic freedom.
